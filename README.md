@@ -63,12 +63,13 @@ I enjoy building reliable software: REST APIs, database-backed web applications,
 
 More work is available on my [portfolio](https://adibgafur.github.io).
 
-## 📊 GitHub Stats
+## 📊 GitHub at a Glance
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=adibgafur&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adibgafur&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+[![Followers](https://img.shields.io/github/followers/adibgafur?style=for-the-badge&logo=github&label=Followers&color=2b39c9)](https://github.com/adibgafur?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=adibgafur&style=for-the-badge&label=Profile+views&color=12806f)](https://github.com/adibgafur)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-5ee6c1?style=for-the-badge&logo=github&logoColor=141a3a&labelColor=141a3a)](https://github.com/adibgafur?tab=repositories)
 
 </div>
 
