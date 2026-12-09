@@ -52,14 +52,14 @@ I enjoy building reliable software: REST APIs, database-backed web applications,
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**Intelligent API Monitoring & Alert System**](https://github.com/adibgafur/intelligent-api-monitoring-system) | Detects slow, failed, or empty API responses and creates LLM alerts with a deterministic fallback. | Node.js, Express, MongoDB, React |
-| [**Samsung Phone Query & Review System**](https://github.com/adibgafur/samsung-phone-assistant) | FastAPI service with a scraper, SQL data layer, and a grounded RAG chatbot. | FastAPI, SQLAlchemy, PostgreSQL, Docker |
-| [**BankingLLM-Optimizer**](https://github.com/adibgafur/banking-llm-optimizer) | A 77-intent banking query classifier with retrieval and validation. | FAISS, Pydantic, Python |
-| [**RAG vs. GraphRAG**](https://github.com/adibgafur/RAG-vs-GraphRAG) | Compares Simple, Graph, and Adaptive Multi-Hop RAG with RAGAS evaluation. | Python, RAG, GraphRAG |
-| [**PhyChat**](https://github.com/adibgafur/phychat) | An offline study assistant that answers questions from PDFs. | Streamlit, Ollama, FAISS |
-| [**Amar Gari**](https://amar-gari-zeta.vercel.app/) | A driving training website, built independently (frontend and backend). | Web |
+| Project | What it does | Stack | Main language |
+| --- | --- | --- | --- |
+| [**Intelligent API Monitoring & Alert System**](https://github.com/adibgafur/intelligent-api-monitoring-system) | Detects slow, failed, or empty API responses and creates LLM alerts with a deterministic fallback. | Node.js, Express, MongoDB, React | ![Top language](https://img.shields.io/github/languages/top/adibgafur/intelligent-api-monitoring-system?style=flat-square&label=) |
+| [**Samsung Phone Query & Review System**](https://github.com/adibgafur/samsung-phone-assistant) | FastAPI service with a scraper, SQL data layer, and a grounded RAG chatbot. | FastAPI, SQLAlchemy, PostgreSQL, Docker | ![Top language](https://img.shields.io/github/languages/top/adibgafur/samsung-phone-assistant?style=flat-square&label=) |
+| [**BankingLLM-Optimizer**](https://github.com/adibgafur/banking-llm-optimizer) | A 77-intent banking query classifier with retrieval and validation. | FAISS, Pydantic, Python | ![Top language](https://img.shields.io/github/languages/top/adibgafur/banking-llm-optimizer?style=flat-square&label=) |
+| [**RAG vs. GraphRAG**](https://github.com/adibgafur/RAG-vs-GraphRAG) | Compares Simple, Graph, and Adaptive Multi-Hop RAG with RAGAS evaluation. | Python, RAG, GraphRAG | ![Top language](https://img.shields.io/github/languages/top/adibgafur/RAG-vs-GraphRAG?style=flat-square&label=) |
+| [**PhyChat**](https://github.com/adibgafur/phychat) | An offline study assistant that answers questions from PDFs. | Streamlit, Ollama, FAISS | ![Top language](https://img.shields.io/github/languages/top/adibgafur/phychat?style=flat-square&label=) |
+| [**Amar Gari**](https://amar-gari-zeta.vercel.app/) | A driving training website, built independently (frontend and backend). | Web | — |
 
 More work is available on my [portfolio](https://adibgafur.github.io).
 
