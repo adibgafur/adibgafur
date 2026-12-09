@@ -63,6 +63,14 @@ I enjoy building reliable software: REST APIs, database-backed web applications,
 
 More work is available on my [portfolio](https://adibgafur.github.io).
 
+## 📈 Language Usage
+
+<div align="center">
+
+<img src="assets/languages.svg" alt="Language usage across my public repositories" width="100%" />
+
+</div>
+
 ## 📊 GitHub at a Glance
 
 <div align="center">
