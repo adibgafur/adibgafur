@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="Language chart placeholder">
+  <rect width="800" height="200" rx="22" fill="#0d1128"/>
+  <text x="400" y="88" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="700" fill="#edf0ff">Language usage</text>
+  <text x="400" y="124" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">The chart appears after the "Update language chart" workflow runs once.</text>
+</svg>
