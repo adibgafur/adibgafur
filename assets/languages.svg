@@ -1,5 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="Language chart placeholder">
-  <rect width="800" height="200" rx="22" fill="#0d1128"/>
-  <text x="400" y="88" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="700" fill="#edf0ff">Language usage</text>
-  <text x="400" y="124" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">The chart appears after the "Update language chart" workflow runs once.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 412" role="img" aria-label="Language usage across public repositories">
+<rect width="800" height="412" rx="22" fill="#0d1128"/>
+<text x="36" y="52" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="700" fill="#edf0ff">Language usage</text>
+<text x="36" y="78" font-family="Georgia,'Times New Roman',serif" font-size="15" fill="#a9b0d6">Across 14 public repositories · updated automatically</text>
+<clipPath id="c"><rect x="36" y="98" width="728" height="16" rx="8"/></clipPath><g clip-path="url(#c)">
+<rect x="36.0" y="98" width="435.0" height="16" fill="#f1e05a"/>
+<rect x="473.0" y="98" width="160.4" height="16" fill="#DA5B0B"/>
+<rect x="635.4" y="98" width="59.3" height="16" fill="#e34c26"/>
+<rect x="696.7" y="98" width="54.3" height="16" fill="#3572A5"/>
+<rect x="753.0" y="98" width="5.5" height="16" fill="#8a63d2"/>
+<rect x="760.5" y="98" width="1.0" height="16" fill="#89e051"/>
+<rect x="763.2" y="98" width="1.0" height="16" fill="#8b93b8"/>
+</g>
+<circle cx="42" cy="150" r="6" fill="#f1e05a"/>
+<text x="58" y="155" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">JavaScript</text>
+<rect x="226" y="145" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="145" width="280.9" height="10" rx="5" fill="#f1e05a"/>
+<text x="764" y="155" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">60.0%</text>
+<circle cx="42" cy="184" r="6" fill="#DA5B0B"/>
+<text x="58" y="189" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">Jupyter Notebook</text>
+<rect x="226" y="179" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="179" width="104.4" height="10" rx="5" fill="#DA5B0B"/>
+<text x="764" y="189" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">22.3%</text>
+<circle cx="42" cy="218" r="6" fill="#e34c26"/>
+<text x="58" y="223" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">HTML</text>
+<rect x="226" y="213" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="213" width="39.4" height="10" rx="5" fill="#e34c26"/>
+<text x="764" y="223" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">8.4%</text>
+<circle cx="42" cy="252" r="6" fill="#3572A5"/>
+<text x="58" y="257" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">Python</text>
+<rect x="226" y="247" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="247" width="36.2" height="10" rx="5" fill="#3572A5"/>
+<text x="764" y="257" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">7.7%</text>
+<circle cx="42" cy="286" r="6" fill="#8a63d2"/>
+<text x="58" y="291" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">CSS</text>
+<rect x="226" y="281" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="281" width="4.8" height="10" rx="5" fill="#8a63d2"/>
+<text x="764" y="291" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">1.0%</text>
+<circle cx="42" cy="320" r="6" fill="#89e051"/>
+<text x="58" y="325" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">Shell</text>
+<rect x="226" y="315" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="315" width="4.0" height="10" rx="5" fill="#89e051"/>
+<text x="764" y="325" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">0.4%</text>
+<circle cx="42" cy="354" r="6" fill="#8b93b8"/>
+<text x="58" y="359" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#edf0ff">PowerShell</text>
+<rect x="226" y="349" width="468" height="10" rx="5" fill="#232a55"/>
+<rect x="226" y="349" width="4.0" height="10" rx="5" fill="#8b93b8"/>
+<text x="764" y="359" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#a9b0d6">0.1%</text>
 </svg>
